@@ -1,0 +1,41 @@
+.quick-chips-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 24px;
+    margin-bottom: 16px;
+}
+
+.quick-chip-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 100px;
+    padding: 8px 16px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.15s ease;
+    display: flex;
+    align-items: center;
+}
+
+.quick-chip-btn:hover {
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid rgba(99, 102, 241, 0.4);
+    color: #a5b4fc;
+}
+
+.quick-chip-btn:active {
+    background: rgba(99, 102, 241, 0.25);
+    transform: scale(0.97);
+    transition: 0.1s;
+}
+
+.chip-icon {
+    font-size: 13px;
+    opacity: 0.75;
+    margin-right: 6px;
+}

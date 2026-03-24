@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  :root {
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    --bg-dark: #0a0a0a;
+    --sidebar-bg: #171717;
+    --chat-bg: #0a0a0a;
+    --bubble-user: #2563eb;
+    --bubble-ai: #141414;
+    --border-subtle: rgba(255, 255, 255, 0.06);
+    --input-bg: #141414;
+    --input-border: rgba(255, 255, 255, 0.1);
+    --accent: #4f46e5;
+    --mode-active: #1d4ed8;
+    --text-primary: #ffffff;
+    --text-muted: rgba(255, 255, 255, 0.45);
+    --badge-bg: #052e16;
+    --badge-text: #4ade80;
+  }
+  
+  body {
+    font-family: var(--font-family);
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    overflow: hidden;
+  }
+  
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }

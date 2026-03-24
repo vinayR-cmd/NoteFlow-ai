@@ -1,0 +1,224 @@
+.sidebar {
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: var(--text-primary);
+}
+
+.sidebar-header {
+    padding: 20px 24px 0;
+}
+
+.app-branding {
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+.app-branding h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Removed privacy badge */
+
+.history-container .section-label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: rgba(255,255,255,0.25);
+    text-transform: uppercase;
+    margin: 20px 0 8px;
+    padding: 0 24px;
+    font-weight: normal;
+}
+
+.modes-container .section-label {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.18);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    padding: 0;
+    font-weight: normal;
+}
+
+.modes-container {
+    display: flex;
+    flex-direction: column;
+    padding: 0 24px;
+    margin-bottom: 24px;
+}
+
+.mode-btn {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.15s ease;
+}
+
+.mode-btn:hover {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.mode-btn:hover .mode-title {
+    color: rgba(255,255,255,0.8);
+}
+
+.mode-btn.active {
+    background: rgba(99,102,241,0.15);
+    border: 1px solid rgba(99,102,241,0.35);
+}
+
+.mode-btn.active .mode-title {
+    color: #a5b4fc;
+    font-weight: 600;
+}
+
+.mode-btn.active .mode-desc {
+    color: rgba(165,180,252,0.6);
+}
+
+.mode-btn.active .mode-icon {
+    filter: brightness(1.2);
+}
+
+.mode-icon {
+    font-size: 18px;
+    margin-top: 2px;
+    opacity: 0.85;
+}
+
+.mode-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.mode-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.55);
+    transition: 0.15s ease;
+}
+
+.mode-desc {
+    font-size: 12px;
+    color: rgba(255,255,255,0.28);
+}
+
+.new-chat-btn {
+    margin: 0 24px 20px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.15s ease;
+}
+
+.new-chat-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.18);
+}
+
+.plus-icon {
+    opacity: 0.6;
+}
+
+.history-container {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.chats-list {
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.chat-item-wrapper {
+    display: flex;
+    align-items: center;
+    border-radius: 7px;
+    transition: 0.15s ease;
+}
+
+.chat-item-wrapper:hover, .chat-item-wrapper.active {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.chat-item-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.45);
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.15s ease;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+.chat-item-wrapper:hover .chat-item-btn,
+.chat-item-wrapper.active .chat-item-btn {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.delete-chat-btn {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.3);
+    padding: 8px 10px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.15s, color 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-item-wrapper:hover .delete-chat-btn {
+    opacity: 0.6;
+}
+
+.delete-chat-btn:hover {
+    opacity: 1 !important;
+    color: #ef4444;
+}
+
+.chat-icon {
+    min-width: 13px;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.chat-title {
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
